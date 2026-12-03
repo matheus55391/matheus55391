@@ -1,7 +1,7 @@
 
 ### 🚀 Sobre mim
 
-- 🤖 Lidero as funcionalidades de IA do [**Clinical System**](https://clinicalsystem.com.br/), SaaS odontológico multi-tenant em produção: notas clínicas com Whisper + LLM e um assistente com function calling.
+- 🏗️ Engenheiro sênior do [**Clinical System**](https://clinicalsystem.com.br/), SaaS odontológico multi-tenant em produção, web e mobile (PWA): lidero a arquitetura do produto, a infraestrutura, o frontend e o backend, e as integrações com serviços externos (API do WhatsApp, Cloudflare AI, LLMs e Whisper).
 - 🧠 Na Spesia (oncologia com IA), integro agentes de IA e Gemini (Vertex AI) aos fluxos clínicos.
 - 🛠️ Stack principal: **TypeScript** (Next.js, NestJS, React Native/Expo) e **.NET** (ASP.NET Core), de ponta a ponta: arquitetura, desenvolvimento e testes.
 - ⚙️ Experiência com sistemas distribuídos, microsserviços, mensageria (Kafka, RabbitMQ) e design de sistemas para alta escala/concorrência.
