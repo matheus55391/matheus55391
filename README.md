@@ -1,11 +1,12 @@
 
 ### 🚀 Sobre mim
 
-- 🔭 Criador e mantenedor do [**Clinical System**](https://clinicalsystem.com.br/), um produto multi-tenant para clínicas odontológicas (50+ clientes pagantes), com integrações de IA (Whisper).
-- 🛠️ Stack principal: **TypeScript** (Next.js, NestJS, React Native/Expo) e **.NET** (ASP.NET Core), de ponta a ponta — arquitetura, desenvolvimento e testes.
+- 🤖 Lidero as funcionalidades de IA do [**Clinical System**](https://clinicalsystem.com.br/), SaaS odontológico multi-tenant em produção: notas clínicas com Whisper + LLM e um assistente com function calling.
+- 🧠 Na Spesia (oncologia com IA), integro agentes de IA e Gemini (Vertex AI) aos fluxos clínicos.
+- 🛠️ Stack principal: **TypeScript** (Next.js, NestJS, React Native/Expo) e **.NET** (ASP.NET Core), de ponta a ponta: arquitetura, desenvolvimento e testes.
 - ⚙️ Experiência com sistemas distribuídos, microsserviços, mensageria (Kafka, RabbitMQ) e design de sistemas para alta escala/concorrência.
 - 🎥 Compartilho conteúdo sobre desenvolvimento web no meu canal do [YouTube](https://www.youtube.com/@matheus-felipe-dev).
-- 🌱 Interesses atuais: integrações com IA, arquitetura multi-tenant e infraestrutura em nuvem (GCP/AWS, Docker, Kubernetes).
+- 🌱 Interesses atuais: agentes de IA, RAG, MCP, arquitetura multi-tenant e infraestrutura em nuvem (GCP/AWS, Docker, Kubernetes).
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas (ADS), com Pós-graduação em Especialização em Engenharia de Software e Arquitetura de Sistemas.
 
 <div align="center">
@@ -28,7 +29,7 @@
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
-| [Clinical System](https://clinicalsystem.com.br/) | Produto multi-tenant para clínicas odontológicas | ASP.NET Core, Next.js |
+| [Clinical System](https://clinicalsystem.com.br/) | SaaS odontológico multi-tenant com IA (Whisper + LLM) | ASP.NET Core, Next.js, OpenAI |
 | [MakeBio](https://www.makebio.com.br/) | SaaS brasileiro de link-in-bio, com Stripe | TypeScript |
 
 ### 🎤 Guildas e estudos internos
